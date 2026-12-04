@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Robert · Game Developer — ORBITAL PROOF</title>
+  <meta name="description" content="Robert is a game developer. ORBITAL PROOF is his seeded roguelike marble game, built from scratch in TypeScript, three.js and Rapier physics. Play the free edition in your browser." />
+  <meta name="theme-color" content="#0a0e0c" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://algoryhmes.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://algoryhmes.github.io/" />
+  <meta property="og:title" content="ORBITAL PROOF — a game by Robert" />
+  <meta property="og:description" content="Roll. Fall. Remember. A seeded roguelike marble game, playable in your browser." />
+  <meta property="og:image" content="https://algoryhmes.github.io/assets/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ORBITAL PROOF — a game by Robert" />
+  <meta name="twitter:description" content="Roll. Fall. Remember. A seeded roguelike marble game, playable in your browser." />
+  <meta name="twitter:image" content="https://algoryhmes.github.io/assets/og.jpg" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preload" as="image" href="assets/hero-poster.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#play">Skip to the game</a>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Robert, game developer: back to top">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <span class="brand-name">Robert</span>
+      <span class="brand-role">Game Developer</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#world">The Game</a>
+      <a href="#craft">Craft</a>
+      <a class="nav-play" href="#play">Play</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg">
+          <source src="assets/hero-960.mp4" type="video/mp4" media="(max-width: 900px)" />
+          <source src="assets/hero.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <p class="eyebrow reveal">A seeded roguelike · in development</p>
+        <h1 id="hero-title" class="title reveal"><span>Orbital</span> <span>Proof</span></h1>
+        <p class="tagline reveal">Roll <i>·</i> Fall <i>·</i> Remember</p>
+        <p class="lede reveal">
+          A glass marble crosses ruined worlds that wind round a mountain. Every run is new, and every fall
+          leaves something behind.
+        </p>
+        <div class="cta reveal">
+          <a class="btn btn-gold" href="#play">Play the free edition</a>
+          <a class="btn btn-ghost" href="#world">Explore the game</a>
+        </div>
+      </div>
+
+      <div class="hero-foot" aria-hidden="true">
+        <span>Designed &amp; built by Robert</span>
+        <span class="scroll-cue"><b></b>Scroll</span>
+      </div>
+    </section>
+
+    <section class="premise" id="world" aria-label="The premise">
+      <p class="label reveal">The premise</p>
+      <blockquote class="reveal">
+        You are a calibration sphere, sent into simulated realities to gather the sum that holds them apart.
+        <em>Die, and what you carried stays behind as an echo. Die again before you reach it, and it is gone.</em>
+      </blockquote>
+    </section>
+
+    <section class="chapters" aria-label="Features">
+      <article class="chapter reveal">
+        <figure class="chapter-media">
+          <img src="assets/thornwood.webp" width="1400" height="788" loading="lazy" decoding="async"
+            alt="The glass marble beside a campfire on a mossy stone platform in the misty Thornwood forest." />
+        </figure>
+        <div class="chapter-text">
+          <span class="num">01</span>
+          <h2>A new world every run</h2>
+          <p>
+            Each level is assembled from a seed: hand-built rooms and rooms the game forges itself, stitched
+            into a path that spirals round a central peak. Each run draws a fresh seed, and every layout it
+            builds is made to be finished.
+          </p>
+        </div>
+      </article>
+
+      <article class="chapter flip reveal">
+        <figure class="chapter-media media-video">
+          <video muted loop playsinline preload="none" poster="assets/launch-poster.webp" data-inview>
+            <source src="assets/launch.mp4" type="video/mp4" />
+          </video>
+        </figure>
+        <div class="chapter-text">
+          <span class="num">02</span>
+          <h2>Powers that rewrite the route</h2>
+          <p>
+            Launch to shatter seals and hop the gaps. Glide across the void. Turn the world itself to find
+            what hides behind it. Each is earned in the opening world, and each changes how you read a level.
+          </p>
+        </div>
+      </article>
+
+      <article class="chapter reveal">
+        <figure class="chapter-media">
+          <img src="assets/campfire.webp" width="1400" height="788" loading="lazy" decoding="async"
+            alt="The marble resting at a campfire, its light spilling over moss-covered ruins." />
+        </figure>
+        <div class="chapter-text">
+          <span class="num">03</span>
+          <h2>Death has weight</h2>
+          <p>
+            Campfires are the only safe light. Fall, and everything you carried waits where you broke. Reach
+            it and it is yours again; fall first, and it is gone. Defeat a level's guardian, and a waystone
+            holds the ground you won while the world beyond it reshapes itself.
+          </p>
+        </div>
+      </article>
+
+      <article class="chapter flip reveal">
+        <figure class="chapter-media">
+          <img src="assets/guardian.webp" width="1400" height="788" loading="lazy" decoding="async"
+            alt="A spiked crimson guardian faces the small glass marble in a ruined jungle arena." />
+        </figure>
+        <div class="chapter-text">
+          <span class="num">04</span>
+          <h2>Guardians, invaders, summons</h2>
+          <p>
+            Deeper worlds bring sweeping machine lasers, latching grabbers and guardians that must be stunned
+            before they break. A masked invader hunts you through the dark and steals what you carry. Break
+            enough foes and you keep their cards, to summon a ghost of them at your side.
+          </p>
+        </div>
+      </article>
+
+      <div class="duo reveal">
+        <figure>
+          <img src="assets/ziggurat.webp" width="1400" height="788" loading="lazy" decoding="async"
+            alt="Sunlit sandstone ruins of the Verdant Ziggurat floating above a sea of hazy treetops." />
+          <figcaption><b>Verdant Ziggurat</b> Sun-bleached stone above a sea of canopy</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/castle.webp" width="1400" height="788" loading="lazy" decoding="async"
+            alt="The castle courtyard between runs: warm flagstones, ivy-hung walls and portals to the wings." />
+          <figcaption><b>The Castle</b> The hub between runs, its wings and its sealed tower</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="play" id="play" aria-labelledby="play-title">
+      <div class="play-head reveal">
+        <p class="label">Play</p>
+        <h2 id="play-title">The free edition</h2>
+        <p class="play-meta">Depths 1–6 · Runs in your browser · Keyboard &amp; mouse or touch</p>
+      </div>
+
+      <div class="cabinet reveal" id="cabinet">
+        <div class="cabinet-screen" id="cabinet-screen">
+          <img src="assets/hero-poster.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="" />
+          <button class="play-btn" id="play-btn" type="button">
+            <span class="play-ring" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8.5 5.8v12.4L19 12z" /></svg></span>
+            <span class="play-text">Start the game</span>
+            <span class="play-sub">About 3 MB · best with sound</span>
+          </button>
+        </div>
+        <div class="cabinet-bar">
+          <span class="bar-title">ORBITAL PROOF <i>·</i> free edition</span>
+          <span class="bar-actions">
+            <button class="bar-link" id="fs-btn" type="button" hidden>Fullscreen</button>
+            <a class="bar-link" href="/marble-rogue-preview/" target="_blank" rel="noopener">Open full page ↗</a>
+          </span>
+        </div>
+      </div>
+
+      <dl class="controls reveal">
+        <div><dt>Roll</dt><dd>WASD · arrows · drag</dd></div>
+        <div><dt>Launch</dt><dd>Right-drag back, release</dd></div>
+        <div><dt>Turn the world</dt><dd>Q / E · mouse wheel</dd></div>
+        <div><dt>Summon</dt><dd>F</dd></div>
+      </dl>
+    </section>
+
+    <section class="craft" id="craft" aria-labelledby="craft-title">
+      <div class="craft-head reveal">
+        <p class="label">Craft</p>
+        <h2 id="craft-title">Built from first principles</h2>
+        <p>
+          No engine. ORBITAL PROOF is written from scratch on a web renderer and a physics library, and held
+          together by tests designed to fail.
+        </p>
+      </div>
+
+      <ul class="stats reveal">
+        <li><b data-count="27000">27,000</b><span>lines of TypeScript</span></li>
+        <li><b data-count="500">500</b><span>automated checks on every change</span></li>
+        <li><b data-count="480">480</b><span>generated levels proven each time</span></li>
+        <li><b data-count="2">2</b><span>runtime dependencies</span></li>
+      </ul>
+
+      <div class="notes">
+        <article class="note reveal">
+          <h3>Levels proven before they ship</h3>
+          <p>A solver walks generated levels with the powers you own: the goal must be reachable, and no gate
+          may be skipped by flying round it. Every change re-proves 480 of them, and a forged room that fails
+          is thrown away.</p>
+        </article>
+        <article class="note reveal">
+          <h3>Tests that can fail</h3>
+          <p>Every section of the test suite carries a negative control: a deliberately broken version it must
+          catch. A test that passes against both the bug and the fix is not a test.</p>
+        </article>
+        <article class="note reveal">
+          <h3>Saves that survive every update</h3>
+          <p>Ten save formats so far, each with its own migration, so progress from the very first build still
+          loads in the latest one.</p>
+        </article>
+        <article class="note reveal">
+          <h3>Physics you can feel</h3>
+          <p>Real rigid-body physics, tuned by measurement: one ledge is a safe drop and two will shatter you,
+          a hit throws you off the platform, and a glide never climbs.</p>
+        </article>
+      </div>
+
+      <ul class="stack reveal" aria-label="Technology">
+        <li>TypeScript</li><li>three.js · WebGL2</li><li>Rapier physics · WebAssembly</li><li>Vite</li><li>Procedural audio</li><li>Mobile-first</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-inner">
+      <p class="foot-name">Robert</p>
+      <p class="foot-role">Game developer</p>
+      <a class="foot-link" href="https://github.com/Algoryhmes" rel="me noopener" target="_blank">GitHub ↗</a>
+    </div>
+    <p class="foot-fine">ORBITAL PROOF is a working title · © 2026 Robert</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
